@@ -1,16 +1,17 @@
 # Fluid Structure Interaction
 
-The following validation studies are based on the well know benchmark developed by Turek and Hron [1] to verify and validate new applicaitons and methods for Fluid Structure Interaction(FSI) Problems.
+The following validation studies are based on the well know benchmark developed by Turek and Hron[1] to verify and validate new applications and methods for Fluid Structure Interaction(FSI) Problems. OpenFPCI has been validated using three test cases, a pure structural study, a pure fluid dynamics study then a combined study.
 
 ## Geometry 
+The domain is shown in the figure below, there is parabolic flow at the inlet with a fixed rigid cylinder and a elastic flag.
 
-[[/images/HronTurek.png|ALT TEXT]]
+[[/images/HronTurek.png]]
 
-## CFD
+## Foam - Extend
 
-## CSM
+## ParaFEM
 
-## FSI
+## OpenFPCI
 
 
 
