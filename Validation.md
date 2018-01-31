@@ -2,7 +2,7 @@
 
 The Fluid Structure Interaction(FSI) benchmark based on a
 
-[[images/HronTurek#.pdf]] 
+[[images/HronTurek#.pdf|ALT TEXT]]] 
 
 ## CFD
 
