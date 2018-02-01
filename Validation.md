@@ -13,9 +13,11 @@ The domain is shown in the figure below, there is parabolic flow at the inlet wi
 ## Foam-Extend
 
 ## ParaFEM
-The CSM3 case involves the gravitational loading of the elastic beam ignoring the fluid completely. The beam undergoes periodic vibration due to the loading
+The CSM3 case involves the gravitational loading of the elastic beam ignoring the fluid completely. The beam undergoes periodic vibration due to the loading. Properties of the material are shown 
 
+[[/images/x_displacement.png]]
 
+[[/images/y_displacement.png]]
 
 ## OpenFPCI
 
